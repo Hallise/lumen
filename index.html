@@ -11,7 +11,7 @@
 
 <body>
     <header class="header">
-        <div class="header__container">
+        <div class="header__container container">
             <h1 class="header__title">Lumen.</h1>
             <nav class="header__mainmenu">
                 <ul>
@@ -43,24 +43,28 @@
                             <h3 class="card__title">Where Shadows Learn to Dance</h3>
                             <p class="card__price">2000 &#8381;</p>
                             <button class="card__btn">cвязаться</button>
+                            <button class="card__btn-add">+</button>
                         </div>
                         <div class="catalog__card">
                             <img class="card__img" src="img/Frame 7_1.jpg" alt="">
                             <h3 class="card__title">The Long Echo of Evening</h3>
                             <p class="card__price">2000 &#8381;</p>
                             <button class="card__btn">cвязаться</button>
+                            <button class="card__btn-add">+</button>
                         </div>
                         <div class="catalog__card">
                             <img class="card__img" src="img/Frame 7_2.jpg" alt="">
                             <h3 class="card__title">Still</h3>
                             <p class="card__price">2000 &#8381;</p>
                             <button class="card__btn">cвязаться</button>
+                            <button class="card__btn-add">+</button>
                         </div>
                         <div class="catalog__card">
                             <img class="card__img" src="img/Frame 7_3.jpg" alt="">
                             <h3 class="card__title">Dusk</h3>
                             <p class="card__price">2000 &#8381;</p>
                             <button class="card__btn">cвязаться</button>
+                            <button class="card__btn-add">+</button>
                         </div>
                     </div>
                 </div>
@@ -92,16 +96,16 @@
                 <div class="feedback__main">
                     <form class="feedback__form" action="">
                         <div class="form_item">
-                            <input class="form__elem form__input" type="text" name="name">
+                            <input class="form__elem form__input" type="text" name="name" placeholder="имя" required>
                         </div>
                         <div class="form_item">
-                            <input class="form__elem form__input" type="tel" name="phone">
+                            <input class="form__elem form__input" type="tel" name="phone" placeholder="телефон" pattern="\+7\-[0-9]{3}\-[0-9]{3}\-[0-9]{2}\-[0-9]{2}" required>
                         </div>
                         <div class="form_item">
-                            <input class="form__elem form__input" type="email" name="mail">
+                            <input class="form__elem form__input" type="email" name="mail" placeholder="email" required>
                         </div>
                         <div class="form_item">
-                            <textarea class="form__elem form__textarea" name="message"></textarea>
+                            <textarea class="form__elem form__textarea" name="message" placeholder="напишите ваш вопрос" required></textarea>
                         </div>
                         <div class="form_item">
                             <input class="form__elem form__submit" type="submit" value="отправить">
