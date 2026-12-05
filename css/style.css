@@ -1,3 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+
 :root {
     --main-font-family:'Inter', sans-serif;
     --background-color: #FFF5F0;
@@ -31,11 +35,18 @@ body {
 
 main {
     flex-grow: 1;
+    margin-top: 100px;
 }
 
 header {
     background-color: var(--background-color);
     box-shadow: 0 2px 20px -15px var(--shadow-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    background-color: var(--background-color);
 }
 
 .header__container {
@@ -57,6 +68,7 @@ header {
 .header__title {
     font-size: 64px;
     font-weight: 800;
+    line-height: 1;
     color: var(--accent-color);
     
 }
@@ -64,6 +76,10 @@ header {
 .mainmenu__link {
     color: var(--text-color);
     text-decoration: none;
+    font-size: 24px;
+    width: 526px;
+    height: 40px;
+    gap: 44;
     transition: color 0.3s;
     }
 
@@ -94,6 +110,8 @@ header {
 }
 
 .catalog__card {
+    background-color: white;
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -167,10 +185,22 @@ header {
     width: 40px;
     height: 40px;
     background-color: white;
-    color: black;
+    color: var(--text-color);
     border: none;
     border-radius: 8px;
-    font-size: 35px; 
+    font-size: 35px;
+    line-height: 1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.card__btn-add:hover,
+.card__btn-add:active,
+.card__btn-add:focus {
+    background-color: var(--accent-color);
 }
 
     /*feedback*/
@@ -193,7 +223,7 @@ header {
 .feedback__intro__title {
     font-size: 90px;
     font-weight: 600;
-    color: black;
+    color: var(--text-color);
     line-height: 92px;
 }
 
@@ -221,7 +251,7 @@ header {
     background-color: var(--background-color);
     padding: 20px;
     font-size: 24px;
-    color: black;
+    color: var(--text-color);
 }
 
 .form__input {
@@ -249,3 +279,174 @@ header {
 .form__submit:focus {
     background-color: var(--shadow-color);
     }
+
+.form_item {
+    position: relative;
+}
+
+.form_item svg {
+    position: absolute;
+    top: 28px;
+    right: 33px;
+}
+
+/*баннер*/
+.banner__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--background-color);
+    margin-top: 56px; 
+}
+
+.banner__title {
+    width: 601px;
+    font-size: 160px;
+    line-height: 1;
+    font-weight: 601;
+    color: var(--text-color);
+    margin-bottom: 52px;
+}
+
+.banner__btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 76px;
+    display: flex;
+    background-color: var(--accent-color);
+    color: var(--bnt-text-color);
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 30px;
+    gap: 10px;
+    transition: background-color 0.3s;
+}
+.banner__btn:hover,
+.banner__btn:focus,
+.banner__btn:active {
+    background-color: var(--shadow-color);
+}
+
+.banner__image {
+    width: 100%;
+    height: 600px;
+    border-radius: 12px;
+    margin-bottom: 140px;
+    margin-left: 30px;
+}
+
+/*о нас*/
+.about__title {
+    font-size: 50px;
+    margin-bottom: 68px;
+}
+
+.about__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.about__top {
+    display: flex;
+    gap: 52px;
+    align-items:center;
+}
+
+.about__img {
+    width: 598px;
+    height: 379px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.about__text {
+    width: 600px;
+    font-size: 30px;
+    height: 222px;
+    margin-top: 157px;
+    margin-bottom: 52px;
+    color: var(--text-color);
+}
+
+.about__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 140px;
+}
+
+.stat-card {
+    width: 396px;
+    height: 168px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 4px solid var(--accent-color);
+    border-radius: 4px;
+    text-align: center;
+    font-size: 30px;
+    color: var(--text-color);
+    transition: background-color 0.3s;
+}
+.stat-card:hover,
+.stat-card:active,
+.stat-card:focus {
+    background-color: var(--accent-color);
+}
+
+/*подвал*/
+.contacts__logo {
+    font-size: 64px;
+    font-weight: 1240px;
+    color: var(--accent-color);
+    margin-bottom: 68px;
+}
+
+.contacts__info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: auto;
+    margin-bottom: 40px;
+}
+
+.contacts__desc {
+    font-size: 30px;
+    width: 493px;
+    height: 180px;
+    margin-bottom: 68px;
+}
+
+.contacts__links {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    font-size: 30px;
+    width: 385px;
+    height: 248px;
+}
+
+.contacts__link {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: 0.3s;
+}
+.contacts__link:hover,
+.contacts__link:active,
+.contacts__link:focus {
+    color: var(--accent-color);
+}
+
+
+.copyright {
+    background-color: var(--accent-color);
+    color: var(--bnt-text-color);
+    padding: 20px 0;
+}
+.copyright__text {
+    font-size: 24px;
+}
